@@ -1,0 +1,105 @@
+{
+  "name": "Rootloops",
+  "author": "Rootloops",
+  "themes": [
+    {
+      "name": "Rootloops Dark",
+      "appearance": "dark",
+      "style": {
+        /* Diagnostics & Popovers (Fixed visibility) */
+        "warning": "#f88c00",
+        "warning.background": "#2a1200",
+        "warning.border": "#4d2a00",
+        "error": "#f30052",
+        "error.background": "#2a000d",
+        "error.border": "#4d001a",
+        "info": "#0081f8",
+        "info.background": "#001a2d",
+        "info.border": "#003355",
+        "hint": "#00afaf",
+        "hint.background": "#002121",
+        "hint.border": "#003d3d",
+
+        /* General App Surface (75% Opacity) */
+        "background": "#0d040066",
+        "border": "#0d0400",
+        "text": "#fff0e5",
+
+        /* Title Bar & Window Chrome */
+        "title_bar.background": "#0d040066",
+        "title_bar.inactive_background": "#0d040066",
+        "title_bar.border": "#0d0400",
+
+        /* Toolbar / Breadcrumbs Area */
+        "toolbar.background": "#0d040066",
+        "pane_group.border": "#0d0400",
+
+        /* Tabs */
+        "tab_bar.background": "#0d040066",
+        "tab.active_background": "#1a080066",
+        "tab.inactive_background": "#0d040066",
+        "tab.border": "#0d0400",
+
+        /* Sidebar / Panels */
+        "panel.background": "#0d040066",
+        "panel.focused_border": "#371a00",
+        "surface.background": "#0d040066",
+        "element.hover": "#371a00",
+        "element.selected": "#371a00",
+        "ghost_element.hover": "#371a00",
+        "ghost_element.selected": "#371a00",
+
+        /* Editor */
+        "editor.background": "#0d040066",
+        "editor.foreground": "#fff0e5",
+        "editor.gutter.background": "#0d040066",
+        "editor.line_number": "#7a4200",
+        "editor.active_line_number": "#f88c00",
+        "editor.active_line.background": "#1a080066",
+        "editor.wrap_guide": "#371a00",
+        "editor.indent_guide": "#371a00",
+
+        /* Terminal */
+        "terminal.background": "#0d040066",
+        "terminal.foreground": "#fff0e5",
+        "terminal.ansi.black": "#371a00",
+        "terminal.ansi.red": "#f30052",
+        "terminal.ansi.green": "#4f9a00",
+        "terminal.ansi.yellow": "#b07700",
+        "terminal.ansi.blue": "#0081f8",
+        "terminal.ansi.magenta": "#c301fb",
+        "terminal.ansi.cyan": "#009797",
+        "terminal.ansi.white": "#f88c00",
+        "terminal.ansi.bright_black": "#7a4200",
+        "terminal.ansi.bright_red": "#ff506e",
+        "terminal.ansi.bright_green": "#5cb200",
+        "terminal.ansi.bright_yellow": "#cc8a00",
+        "terminal.ansi.bright_blue": "#4699ff",
+        "terminal.ansi.bright_magenta": "#d057ff",
+        "terminal.ansi.bright_cyan": "#00afaf",
+        "terminal.ansi.bright_white": "#ffdbbe",
+
+        "players": [
+          {
+            "cursor": "#f88c00",
+            "selection": "#371a00",
+            "background": "#371a00"
+          }
+        ],
+        "syntax": {
+          "comment": { "color": "#f88c00" },
+          "keyword": { "color": "#f30052", "font_weight": 700 },
+          "function": { "color": "#0081f8" },
+          "type": { "color": "#c301fb" },
+          "variant": { "color": "#009797" },
+          "string": { "color": "#4f9a00" },
+          "number": { "color": "#b07700" },
+          "operator": { "color": "#f88c00" },
+          "property": { "color": "#00afaf" },
+          "punctuation": { "color": "#fff0e5" },
+          "variable": { "color": "#fff0e5" }
+        }
+      }
+    }
+  ]
+}

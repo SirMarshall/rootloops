@@ -1,0 +1,7 @@
+id = "rootloops-theme"
+name = "Rootloops"
+version = "0.0.1"
+schema_version = 1
+authors = ["Rootloops"]
+description = "A beautiful burnt-orange high contrast theme."
+repository = "https://rootloops.sh"
